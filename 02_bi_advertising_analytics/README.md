@@ -137,7 +137,7 @@ The dashboard enables users to:
 ### Channel performance differs sharply
 
 - **Organic traffic** is the largest source of users in every month.
-- Several paid channels reached **ROI of 150–300%** by early 2020, while others stayed deeply negative all year. Budget should be moved from the weakest channels to the strongest.
+- Although campaign types were unprofitable on average, several individual paid channels reached **ROI of 150–300%** by early 2020, while others stayed deeply negative all year. Budget should be moved from the weakest channels to the strongest.
 - Average session length is about **30 minutes for every channel**, so channels differ in conversion and cost, not in engagement.
 
 ### Audience and devices
