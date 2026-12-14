@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-A full A/B testing cycle for an entertainment app with an infinite short-video feed: from test design and sample size calculation to monitoring and the final decision.
+A full A/B testing cycle for an entertainment app with an infinite short-video feed: from test design and sample size calculation to monitoring and a data-based recommendation.
 
-The recommendation team built a new algorithm that should show users more interesting content. My task was to plan the experiment, check that it runs correctly, and decide whether the new algorithm should be rolled out.
+The recommendation team built a new algorithm that should show users more interesting content. My task was to plan the experiment, check that it runs correctly, and assess whether the data supports rolling out the new algorithm.
 
 📓 **Notebook:** [`ab_test_recommendations.ipynb`](ab_test_recommendations.ipynb) (in Russian)
 
@@ -66,11 +66,11 @@ The app makes money in two ways: a paid ad-free subscription and ads for users w
 
 ---
 
-## Decision
+## Recommendation
 
-**Do not roll out the new algorithm.** It did not increase the target metric; the observed difference is even slightly negative.
+**The data does not support rolling out the new algorithm.** It did not increase the target metric; the observed difference is even slightly negative.
 
-**Limitation:** the test collected about 15.2–15.4k new users per group instead of the planned 41k. The duration was calculated from total daily traffic (~9.9k users), while the metric is based only on first sessions of new users. As a result, the power to detect a +3% effect was about 50% instead of 80%. Since the observed effect is negative, this does not change the decision, but in future tests the duration should be calculated from the number of new users per day.
+**Limitation:** the test collected about 15.2–15.4k new users per group instead of the planned 41k. The duration was calculated from total daily traffic (~9.9k users), while the metric is based only on first sessions of new users. As a result, the power to detect a +3% effect was about 50% instead of 80%. Since the observed effect is negative, this does not change the conclusion, but in future tests the duration should be calculated from the number of new users per day.
 
 **Next steps:**
 - check the effect in separate segments (devices, regions);
